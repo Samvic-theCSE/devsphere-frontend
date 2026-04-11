@@ -24,11 +24,7 @@ export function AgentFeed({ logs }: AgentFeedProps) {
       className="flex-1 overflow-y-auto space-y-4 pr-2 scroll-smooth"
     >
       {logs.length === 0 ? (
-        <div className="h-full flex flex-col items-center justify-center text-center py-12 border border-dashed border-border rounded-xl">
-          <p className="text-xs text-muted-foreground max-w-[200px]">
-            Ready for instructions. Initiate a task to see the multi-agent mesh in action.
-          </p>
-        </div>
+        <div className="h-full flex flex-col items-center justify-center text-center py-12" />
       ) : (
         logs.map((log, index) => (
           <div 

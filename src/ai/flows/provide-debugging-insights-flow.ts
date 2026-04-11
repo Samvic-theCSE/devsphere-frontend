@@ -38,9 +38,9 @@ Test Results:
 {{{testResults}}}
 
 Generated Code:
-```
+\`\`\`
 {{{generatedCode}}}
-```
+\`\`\`
 
 Provide your analysis and suggested fixes in the following format:
 `,

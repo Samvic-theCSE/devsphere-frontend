@@ -75,16 +75,7 @@ export function DevSphereDashboard() {
         {/* Center/Right Panel: Workspace */}
         <div className="flex-1 flex flex-col overflow-hidden bg-background">
           {workflowState.status === 'idle' ? (
-            <div className="flex-1 flex flex-col items-center justify-center p-12 text-center opacity-60">
-              <div className="w-24 h-24 rounded-full border-2 border-dashed border-border flex items-center justify-center mb-6">
-                <Layout className="w-10 h-10 text-muted-foreground" />
-              </div>
-              <h3 className="text-2xl font-headline mb-3">Workspace Awaiting Tasks</h3>
-              <p className="max-w-md text-muted-foreground">
-                Define your project requirements in the left panel to activate the AI agent mesh. 
-                DevSphere will architect, implement, and verify your code automatically.
-              </p>
-            </div>
+            <div className="flex-1" />
           ) : (
             <div className="flex-1 flex flex-col h-full">
               {/* Tab Navigation (Simulation) */}
