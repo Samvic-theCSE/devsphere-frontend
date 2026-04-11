@@ -1,3 +1,9 @@
+import { DevSphereDashboard } from '@/components/devsphere/Dashboard';
+
 export default function Home() {
-  return <></>;
+  return (
+    <main className="min-h-screen">
+      <DevSphereDashboard />
+    </main>
+  );
 }
